@@ -1,0 +1,32 @@
+1. A
+2. A
+3. D
+4. D
+5. A
+6. B
+7. A
+8. B
+9. B
+10. D
+11. A
+12. D
+13. C
+
+
+
+1. CSR bol browser deer JavaScript ashiglaad page render hiideg.
+ SSR bol server deer render hiigeed belen HTML browser ruu yavuuldag. 
+ SSR ni ehnii achaalal hurdan bas SEO-d sain. CSR ni interactive ajillagaand iluu tohiromjtoi.
+
+2. Next.js Image component ni zurgiig optimize hiideg. 
+Zurag hurdan achaalagdana, lazy loading hiine bas performance saijruulna.
+
+3. Dynamic routing gedeg ni URL parameter ashiglaad dynamic page hiih yum. 
+Jishee ni app/product/[id]/page.js gej uusgene. [id] ni dynamic parameter yum.
+
+4. localStorage ni string turliin ugugdul hadgaldag.
+ Object hadgalahdaa JSON.stringify() ashiglana.
+  Butsaaj avahdaa JSON.parse() ashigladag.
+
+5. Parent component setState function-ee propsoor child component ruu damjuuldag.
+ Child component ter function ashiglaad state update hiideg.
